@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="cover-title cover-desc">
+  <title id="cover-title">Finite World</title>
+  <desc id="cover-desc">A line travels between two finite worlds. A third world is only a trace.</desc>
+  <defs>
+    <linearGradient id="sky" x2="1" y2="1"><stop stop-color="#132626"/><stop offset="1" stop-color="#0a1518"/></linearGradient>
+    <linearGradient id="thread" x2="1" y2="0"><stop stop-color="#89c7b6"/><stop offset="1" stop-color="#edc28e"/></linearGradient>
+  </defs>
+  <rect width="1280" height="360" rx="18" fill="url(#sky)"/>
+  <path d="M64 69h52M64 291h1152" stroke="#7ea69d" stroke-opacity=".5"/>
+  <text x="64" y="115" fill="#aaccc0" font-family="system-ui,sans-serif" font-size="16" letter-spacing="4">INDEPENDENT GAME R&amp;D</text>
+  <text x="59" y="196" fill="#f4f2e6" font-family="Georgia,serif" font-size="80">Finite World</text>
+  <text x="64" y="247" fill="#d5dfd2" font-family="system-ui,sans-serif" font-size="23">Every world ends. Some relationships carry on.</text>
+  <g fill="none" stroke-width="1.5">
+    <path d="M780 266v-147l48-40h114v187z" stroke="#81b2a7"/>
+    <path d="M797 266v-136l36-32h93v168z" stroke="#527b75"/>
+    <path d="M1001 266V77h128l53 49v140z" stroke="#c9aa86"/>
+    <path d="M1019 266V96h103l44 39v131z" stroke="#715d4b"/>
+    <path d="M725 250c69-17 110-83 172-74 71 10 141 56 209 14 45-28 54-65 110-80" stroke="url(#thread)" stroke-width="3"/>
+  </g>
+  <g fill="#ddc09b"><circle cx="897" cy="176" r="5"/><circle cx="1106" cy="190" r="5"/><circle cx="1216" cy="110" r="4"/></g>
+  <path d="M847 212v26m-9-17 9-6 9 6m-9 17-7 14m7-14 8 14m211-42v26m-9-17 9-6 9 6m-9 17-7 14m7-14 8 14" stroke="#dae8d7" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+  <g fill="#dae8d7"><circle cx="847" cy="205" r="4"/><circle cx="1066" cy="203" r="4"/></g>
+  <text x="64" y="324" fill="#aaccc0" font-family="system-ui,sans-serif" font-size="14" letter-spacing="2">SQUAD ADVENTURE  /  TECHNICAL PROTOTYPE</text>
+</svg>

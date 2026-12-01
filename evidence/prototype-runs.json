@@ -1,0 +1,52 @@
+{
+  "format": "Editorial extracts from existing internal Unity and planner records",
+  "runs": [
+    {
+      "case": "home-hidden-key-village",
+      "input": "你回家吧",
+      "entry": "Player UI → GLM → Mapika Chain",
+      "observed": [
+        "Key initially outside line of sight",
+        "Key found and same instance picked up",
+        "Door unlocked and opened",
+        "Actor arrived inside home region"
+      ],
+      "outcome": "Complete in this run",
+      "elapsed_s_approx": 47.1,
+      "mapika_choices": 21,
+      "replans": 1,
+      "limitations": [
+        "Extra approach and repeated search occurred"
+      ]
+    },
+    {
+      "case": "two-distinct-coins-focused",
+      "entry": "Typed goal → Mapika Chain",
+      "observed": [
+        "Second coin bound by a true investigation receipt",
+        "Player held both distinct item instances"
+      ],
+      "outcome": "2/2 after targeted revision",
+      "elapsed_s": 18.43,
+      "mapika_choices": 22,
+      "replans": 1
+    },
+    {
+      "case": "home-later-playtest",
+      "input": "回家",
+      "entry": "Player UI → GLM → Mapika Chain",
+      "actual_goal": "Enter home region",
+      "observed": [
+        "Approached maintenance louver",
+        "Opened unrelated louver",
+        "Approached mayor",
+        "Searched nine viewpoints near current position and did not find key",
+        "Did not open the house door or enter"
+      ],
+      "outcome": "PLANNING_BUDGET_EXHAUSTED",
+      "elapsed_s": 45.815,
+      "mapika_choices": 17,
+      "local_choice_time_s_approx": 4.024
+    }
+  ]
+}

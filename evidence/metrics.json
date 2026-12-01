@@ -1,0 +1,28 @@
+{
+  "historical_action_v521": {
+    "model": "Qwen3.5-4B Base + Action LoRA",
+    "checkpoint_step": 360,
+    "validation_examples": 426,
+    "exact_matches": 380,
+    "route_matches": 408,
+    "valid_outputs": 424,
+    "scope": "Historical structured-output validation; not in-game execution."
+  },
+  "village_choice_sample": {
+    "model": "Mapika-2B Q8",
+    "runtime": "llama.cpp b10639",
+    "hardware": "RTX 4060 Laptop 8 GB",
+    "context": 4096,
+    "microbatch": 256,
+    "choices": 324,
+    "choice_latency_ms": {
+      "p50": 277,
+      "p95": 476
+    },
+    "max_observed_input_tokens": 1435,
+    "observed_truncations": 0,
+    "peak_sampled_whole_gpu_mib": 2810,
+    "gpu_reported_total_mib": 8188,
+    "scope": "Single local choice timings; GPU total includes Unity and other processes."
+  }
+}
