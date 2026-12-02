@@ -1,6 +1,10 @@
 # Finite World · 有限世界
 
-**2D squad adventure RPG · Independent development · Unity technical prototype**
+**Solo-developed · In development**
+
+I’m currently building and testing the systems that let characters understand requests, plan what to do, and carry it out in Unity. I’m aiming to finish the first playable demo around **January 2027**.
+
+*Finite World* is a top-down 2D squad RPG that combines squad tactics, light life-sim elements, and character-driven interactive storytelling. On each expedition, you explore, investigate, and fight. You can also talk to companions to divide up the work, agree on what to do when things go wrong, and carry those shared experiences into the next world.
 
 [简体中文](README.md) · [Unity playtests](demo/README.md) · [Game design](docs/GAME_DESIGN.md) · [Architecture](docs/SYSTEM_ARCHITECTURE.md) · [Development log](DEVLOG.md)
 
@@ -48,7 +52,11 @@ A later design direction is asynchronous sharing of endings, Embers and traces l
 
 ## Gameplay footage
 
-**Footage pending.** The published playtests show the player request, interpreted objective, NPC actions and world outcome. They include both successful and incomplete runs. The current village uses third-party prototype assets. Original portraits, animation, environments and UI are planned separately. [Unity playtests](demo/README.md) · [Development results](docs/DEVELOPMENT_RESULTS.md)
+[**Download the prototype recording** (58 seconds · MP4)](https://github.com/QUARTZAQUA/finite-world/releases/download/prototype-footage-2026-11-18/finite-world-prototype-2026-11-18.mp4) · [Unity playtests](demo/README.md)
+
+[![Unity playtest showing the character’s route and the door in its open state.](demo/prototype-2026-11-18.jpg)](https://github.com/QUARTZAQUA/finite-world/releases/download/prototype-footage-2026-11-18/finite-world-prototype-2026-11-18.mp4)
+
+Recorded on **November 18, 2026**. The clip starts with a Chinese instruction in the chat box, then shows the character moving, the door opening and locking again, and the final in-game reply. It includes the Unity editor view and the temporary art and interface used at the time. [Recording notes](https://github.com/QUARTZAQUA/finite-world/releases/tag/prototype-footage-2026-11-18)
 
 ## Architecture
 

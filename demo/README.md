@@ -2,7 +2,13 @@
 
 [首页](../README.md) · [研发结果总表](../docs/DEVELOPMENT_RESULTS.md) · [证据摘录](../evidence/README.md)
 
-**实机录像待补。** 下列案例来自既有 Unity Main 记录。玩家中文、限定的高层目标以及二者进入游戏的区别会逐项标出。地图采用临时素材，录像补充后会标明所用入口、关键操作、世界终态和任何剪辑。
+## 2026 年 11 月 18 日 · 早期 Unity 原型录像
+
+[**下载实机录像**（58 秒 · MP4 · 无声）](https://github.com/QUARTZAQUA/finite-world/releases/download/prototype-footage-2026-11-18/finite-world-prototype-2026-11-18.mp4) · [发布说明](https://github.com/QUARTZAQUA/finite-world/releases/tag/prototype-footage-2026-11-18)
+
+前半段在聊天框输入指令并选择角色，后半段可对照上方 Scene 视图的角色路径与下方 Game 视图的屋门状态。约 48 秒时屋门开启，约 56 秒时显示已上锁，并出现角色回复。公开视频保留原有顺序和时长，为便于下载重新编码，并移去了静音音轨。
+
+下列案例按各自的 Unity Main 测试记录整理，分别标出普通中文入口与受控高层目标。
 
 ## 从聊天框下令
 

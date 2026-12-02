@@ -1,6 +1,10 @@
 # 有限世界 · Finite World
 
-**2D 小队冒险 RPG · 独立研发 · Unity 技术原型**
+**单人独立开发 · 开发中**
+
+我目前在搭建和测试游戏的技术底座，包括角色如何理解指令、规划行动并在 Unity 世界里完成任务。首个可玩 Demo 预计在 **2027 年 1 月前后**完成。
+
+《有限世界》是一款俯视角 2D 小队冒险 RPG，结合小队战术、轻度生活模拟和角色驱动的互动叙事。玩家在一次次远征中探索、调查和作战，也能用自然语言与同伴分工、商量遇险时怎么办，并把共同经历带进下一次远征。
 
 [English](README_EN.md) · [实机演示](demo/README.md) · [游戏设计](docs/GAME_DESIGN.md) · [系统架构](docs/SYSTEM_ARCHITECTURE.md) · [开发日志](DEVLOG.md)
 
@@ -48,7 +52,11 @@ Unity 记录已发生的事件。角色只根据自己的认知与经历作出�
 
 ## 实机演示
 
-**实际录像待补。** 已公开的实测案例来自 Unity Main。可查看自然语言要求、模型理解、技能选择和最终世界状态，并对照受控用例与自由实玩的差异。当前场景使用第三方通用素材验证系统。正式立绘、动画、场景和界面计划另行制作。 [看实测案例](demo/README.md) · [看完整研发结果](docs/DEVELOPMENT_RESULTS.md)
+[**下载实机录像**（58 秒 · MP4）](https://github.com/QUARTZAQUA/finite-world/releases/download/prototype-footage-2026-11-18/finite-world-prototype-2026-11-18.mp4) · [实机案例](demo/README.md)
+
+[![Unity 实机画面。女仆沿路径移动，屋门状态显示已开。](demo/prototype-2026-11-18.jpg)](https://github.com/QUARTZAQUA/finite-world/releases/download/prototype-footage-2026-11-18/finite-world-prototype-2026-11-18.mp4)
+
+这段录像录于 **2026 年 11 月 18 日**。画面从聊天框下达中文指令开始，可以看到角色走位，屋门开启、重新锁上，以及任务结束时的对话。录制保留了 Unity 编辑器视图和当时使用的临时素材、界面。 [录像说明](https://github.com/QUARTZAQUA/finite-world/releases/tag/prototype-footage-2026-11-18)
 
 ## 技术架构
 
