@@ -1,40 +1,37 @@
-# Finite World · 有限世界
+# Finite World
 
-[简体中文](README.md) · [Game design overview](#game-design) · [Prototype evidence](#prototype-evidence)
+[简体中文](README.md) · [Unity playtest](demo/README.md) · [Architecture](docs/SYSTEM_ARCHITECTURE.md)
 
-![Finite World portfolio cover. Abstract shapes connect two consciousness worlds.](diagrams/finite-world.svg)
+The fighting is over. You ask the person who stood by you whether she’ll come to the next world. Her sister is still here.
 
-**An independent 2D squad adventure RPG in development. Each world comes to an end. What you and your companions lived through can travel with you.**
+**Finite World is a 2D squad adventure RPG in development.** You enter small consciousness worlds under attack by an AI, meet the people living there, and work alongside them. After each expedition, you can invite one person into the resistance. What you did together, what you promised, and who they would leave behind all matter.
 
-An AI following a faulty directive trapped humanity inside separate consciousness worlds. You enter these small communities as a member of a surviving resistance unit. Explore, fight alongside the people you meet, and decide whom to trust with information or responsibilities. When a world is liberated, you can invite one person to join you. Their loyalties may lead them to stay.
+**Current stage:** a Unity technical prototype with verified in-world NPC actions from Chinese player requests. The full campaign is in design. Gameplay footage is pending.
 
-## Gameplay footage
+## A decision you make in the game
 
-**Footage pending.** [Demo notes](demo/README.md). The current Unity village is a technical prototype for natural-language interaction and in-world NPC behavior. The recording will show an unedited or clearly marked task, the character’s actions, and the resulting world state. There is currently no public downloadable build. Prototype assets are placeholders for future art.
+Someone is calling for help to the north. You stay with a wounded companion and send another to look. You tell her to come back if she sees anyone, and to stay out of danger.
 
-## Game design
+What interests me is what happens after that. She knows the area better than you. She may recognize the person calling for help. What she does, what she tells you when she returns, and whether you trust her with the next job are part of the same story. This is a design scenario. The prototype has investigation, movement and task feedback. Putting earlier agreements to the test is a goal for the first playable slice. [Game design](docs/GAME_DESIGN.md)
 
-- **Coordinate people with their own priorities.** Explore and investigate personally or ask a companion to handle a different problem. Each character acts on their own information, experiences and priorities.
-- **Make promises that matter later.** “If I’m not there, listen to her” sets a delegation rule. “If it turns dangerous, come back for me” gives a conditional instruction. The design asks whether characters can remember such agreements and act on them during later crises.
-- **Carry relationships across worlds.** A world can be liberated, partly saved or lost. Companionship, trust and unresolved promises are intended to survive a change of world. A threatened world may leave an Ember, a compressed trace of people and experiences.
+## One real run, and one that failed
 
-The full campaign loop, long-term agreements, corruption and the Ember system are design work. The current prototype validates selected pieces of the experience.
+In Unity, I told the maid to go home. She found an initially hidden key, picked up that same instance, unlocked the door, and entered the house. The game verified the pickup, the door state and her arrival. This run took about **47 seconds**.
 
-## Prototype evidence
+In a later playtest, the same request led her to open an unrelated service louver and walk over to the mayor. She never reached the house. GLM selected the right destination in both runs. The difference was in local planning and how the search used its clues. [Side-by-side run notes](demo/README.md)
 
-| Research area | Observed result |
-| --- | --- |
-| Language to in-world actions | In one Unity Main run, the maid discovered an initially hidden key, picked up that instance, opened a locked door and entered the home. A later run of the same intent failed, revealing a planning relevance bug. |
-| Local skill-chain planning | Mapika-2B selects skill calls. Selected runs demonstrated cross-domain plans, binding a discovered instance from a receipt, and continuing when a condition was met. |
-| Model training | The historical Qwen3.5-4B Action LoRA matched 380 of 426 validation targets (89.2%) on its structured-output benchmark. This measures an older protocol. |
-| Laptop inference | 324 local Mapika Q8 choices on an RTX 4060 Laptop 8 GB. Single-choice latency was 277 ms median and 476 ms at P95. Peak sampled whole-GPU usage was 2,810 MiB. Task durations are measured separately. |
+## My role
 
-The playable prototype uses **GLM for intent → local Mapika skill-chain planning → Unity for world execution and verification**. The target design also includes a Decision & Routing layer and a local semantic model. See [architecture](docs/SYSTEM_ARCHITECTURE.md), [development results](docs/DEVELOPMENT_RESULTS.md) and [evidence](evidence/README.md). The detailed design notes are currently in Chinese.
+I designed the game and its core mechanics, set the architecture and model direction, and worked on training data, model evaluation, deployment and Unity playtesting. I use AI-assisted coding and trace failures through model decisions and the resulting game state.
 
-## My contribution
+GLM interprets the request. A local model, Mapika, chooses and assembles skills. Unity owns execution and verifies what happened. [Runtime and target architecture](docs/SYSTEM_ARCHITECTURE.md)
 
-I originated the game concept and core mechanics, set the architecture and model direction, and drove task design, data specifications, fine-tuning and evaluation, Unity playtesting, and failure analysis. I use AI-assisted coding and evaluate changes against physical game outcomes, model traces and execution receipts.
+## Further reading
 
-[Game design](docs/GAME_DESIGN.md) · [Autonomous planning](docs/AUTONOMOUS_PLANNING.md) · [Character intelligence](docs/CHARACTER_INTELLIGENCE.md) · [Training and inference](docs/TRAINING_AND_INFERENCE.md) · [Roadmap](docs/ROADMAP.md)
+The detailed documentation is in Chinese. The selected evidence files contain English descriptions.
 
-This public portfolio contains design notes, diagrams and selected evidence. The Unity project, game assets, model weights and training data are kept separately. No project-wide open-source license is granted here.
+- [Game design](docs/GAME_DESIGN.md) and [roadmap](docs/ROADMAP.md)
+- [Planning](docs/AUTONOMOUS_PLANNING.md) and [character intelligence](docs/CHARACTER_INTELLIGENCE.md)
+- [Development results](docs/DEVELOPMENT_RESULTS.md), [training and inference](docs/TRAINING_AND_INFERENCE.md), and [selected run data](evidence/prototype-runs.json)
+
+This public development portfolio contains design notes and selected evidence. The Unity project, game assets and model files are kept separately. No project-wide open-source license is granted here.
