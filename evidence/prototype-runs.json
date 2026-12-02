@@ -47,6 +47,53 @@
       "elapsed_s": 45.815,
       "mapika_choices": 17,
       "local_choice_time_s_approx": 4.024
+    },
+    {
+      "case": "louver-return-village",
+      "input": "打开检修区的百叶，然后回来找我",
+      "entry": "Player UI → GLM → Mapika Chain",
+      "observed": [
+        "Visible maintenance object bound from the current actor context",
+        "Louver opened and its blocking collider was disabled",
+        "Actor returned to the player"
+      ],
+      "outcome": "Complete in this run",
+      "elapsed_s_approx": 15.4
+    },
+    {
+      "case": "two-distinct-coins-village",
+      "input": "去找两枚金币，都交给我",
+      "entry": "Player UI → GLM → Mapika Chain",
+      "observed": [
+        "Both coins initially occluded",
+        "First coin discovered",
+        "Remaining plan exhausted its choice budget"
+      ],
+      "outcome": "0/2 transferred in the final run"
+    },
+    {
+      "case": "independent-louver-discovery",
+      "entry": "Player UI → GLM → Mapika Chain",
+      "observed": [
+        "The maid knew the actual louver instance",
+        "The mayor initially received the public region and object category",
+        "The mayor discovered the louver through his own observation receipt"
+      ],
+      "outcome": "Knowledge isolation verified; mayor did not complete return"
+    },
+    {
+      "case": "follow-and-cancel",
+      "input": [
+        "跟着我，等我叫你停再停。",
+        "别跟了"
+      ],
+      "entry": "Player UI → GLM → existing persistent Movement behavior",
+      "observed": [
+        "Follow started on the shared runtime",
+        "Explicit cancel settled the same execution",
+        "Game view confirmed the stop"
+      ],
+      "outcome": "Follow and cancellation verified; no Mapika choice in this test"
     }
   ]
 }
